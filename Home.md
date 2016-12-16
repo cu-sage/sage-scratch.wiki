@@ -1,5 +1,9 @@
 Welcome to the sage-scratch wiki!
 
-Classes
+##  Classes
+
 PointArg
+
 Block
+
+BlockMenu
