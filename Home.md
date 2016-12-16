@@ -1,4 +1,4 @@
-Welcome to the sage-scratch wiki!
+Sage-scratch is the Scratch editor with SAGE features. 
 
 ##  Classes
 
