@@ -1,4 +1,4 @@
-Sage-scratch is the Scratch editor with SAGE features. 
+Sage-scratch is the Scratch editor within SAGE. 
 
 ##  Classes
 
