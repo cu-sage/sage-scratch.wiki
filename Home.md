@@ -6,4 +6,4 @@ Welcome to the sage-scratch wiki!
 
 [Block](https://github.com/cu-sage/sage-scratch/wiki/Block)
 
-[BlockMenu](https://github.com/cu-sage/sage-scratch/wiki/BlockMenu)
+[BlockMenus](https://github.com/cu-sage/sage-scratch/wiki/BlockMenus)
