@@ -2,8 +2,8 @@ Welcome to the sage-scratch wiki!
 
 ##  Classes
 
-PointArg
+[PointArg](https://github.com/cu-sage/sage-scratch/wiki/PointArg)
 
-Block
+[Block](https://github.com/cu-sage/sage-scratch/wiki/Block)
 
-BlockMenu
+[BlockMenu](https://github.com/cu-sage/sage-scratch/wiki/BlockMenu)
